@@ -1,0 +1,14 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+      {
+          "Sid": "AllowAPIGatewayInvokeAndRead",
+          "Effect": "Allow",
+          "Action": [
+              "execute-api:Invoke",
+              "apigateway:GET"
+          ],
+          "Resource": "arn:aws:execute-api:us-east-1:YOUR-ACCOUNT-ID:YOUR-API-ID/*"
+      }
+  ]
+}

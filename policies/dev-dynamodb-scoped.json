@@ -1,0 +1,18 @@
+{
+	"Version": "2012-10-17",
+	"Statement": [
+		{
+			"Sid": "AllowSpecificTableCRUD",
+			"Effect": "Allow",
+			"Action": [
+				"dynamodb:GetItem",
+				"dynamodb:PutItem",
+				"dynamodb:DeleteItem",
+				"dynamodb:UpdateItem",
+				"dynamodb:Query",
+				"dynamodb:Scan"
+			],
+			"Resource": "arn:aws:dynamodb:us-east-1:YOUR-ACCOUNT-ID:table/YOUR-TABLE-NAME"
+		}
+	]
+}
